@@ -70,3 +70,4 @@ Not directly. Version 2025.4 cannot read the `.gme` container, so restore the fi
 Gamemaker Enterprise is a commercial product of its respective vendor. Windows is a trademark of Microsoft Corporation. Other product names and export platform names mentioned here are trademarks of their respective owners. Feature availability can differ by edition and license tier.
 
 <!-- m:80d7b24975 -->
+
